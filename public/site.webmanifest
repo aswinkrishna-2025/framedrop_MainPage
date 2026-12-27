@@ -1,12 +1,12 @@
 {
-  "name": "Frame Drop Interactive",
-  "short_name": "Frame Drop",
-  "description": "Story-driven cinematic games from Wayanad, Kerala.",
+  "name": "FrameDrop Interactive",
+  "short_name": "FrameDrop",
+  "description": "Free games from Kerala. Play on your phone or computer, alone or with friends.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#070707",
-  "theme_color": "#070707",
+  "background_color": "#f03a17",
+  "theme_color": "#f03a17",
   "icons": [
     {
       "src": "/icon-192.png",

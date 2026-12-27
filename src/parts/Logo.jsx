@@ -1,4 +1,4 @@
-import { FRAMEDROP, INTERACTIVE, MARK } from "../logo-paths.js";
+import { FRAMEDROP, INTERACTIVE, INTERACTIVE_E, MARK } from "../logo-paths.js";
 
 // mark on the left, name on the right
 export function Logo() {
@@ -19,6 +19,11 @@ export function Logo() {
       <path
         className="logo__sub"
         d={INTERACTIVE}
+        transform="translate(113 107) scale(.86) translate(-298 -782)"
+      />
+      <path
+        className="logo__sub"
+        d={INTERACTIVE_E}
         transform="translate(113 107) scale(.86) translate(-298 -782)"
       />
     </svg>

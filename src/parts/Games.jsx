@@ -71,7 +71,18 @@ function Snowball() {
               Get it from Microsoft Store
             </a>
           }
-        />
+        >
+          <p className="trailer">
+            Watch the trailer in{" "}
+            <a className="link" href={GAMES.snowball.trailers.ml}>
+              Malayalam
+            </a>{" "}
+            or{" "}
+            <a className="link" href={GAMES.snowball.trailers.en}>
+              English
+            </a>
+          </p>
+        </Words>
         <Frame clip="snowball" name={GAMES.snowball.name}>
           <Hider id="star" />
           <div className="snowcap" aria-hidden="true" />

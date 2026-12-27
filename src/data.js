@@ -16,6 +16,7 @@ export const GAMES = {
     name: "Snowball Fight 3D",
     url: `${PLAY}/snowball-fight/`,
     store: "https://apps.microsoft.com/detail/9MXQLVZ2T972",
+    trailers: { ml: "https://youtu.be/Byez1A4X2NM", en: "https://youtu.be/Z5K_DclYZs4" },
     line: "It snowed in Kerala. You know what happens next.",
     text: "Throw, hide in a haystack, build a wall out of snow. Take too many hits and you end up as a snowman. The last one standing wins.",
     facts: [

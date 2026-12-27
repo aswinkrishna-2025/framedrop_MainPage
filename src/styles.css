@@ -377,6 +377,11 @@ p {
   margin-top: 1.5em;
 }
 
+.trailer {
+  margin-top: 1.2em;
+  font-weight: 600;
+}
+
 /* the frame that drops into place */
 .frame {
   position: relative;
